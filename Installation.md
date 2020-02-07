@@ -9,9 +9,10 @@ General Requirements:
 * Windows 8.1 up with .NET Framework Installed with latest update
 
 Requirements for working and compile the project:
+* Windows 8 and newer with 64 bit operating system Installed
 * Quad Core intel core generation Series or AMD Ryzen Series
 * 4GB RAM and better
-* .NET CLR compiler installed
-* Visual studio with .NET Framework 4.7+ to easily manage Dependency files
+* Roslyn installed (.NET compiler)
+* Visual studio with .NET Framework 4.7+ to easily manage dependency files
 * Your Favorites Text Editor (Optional)
 
