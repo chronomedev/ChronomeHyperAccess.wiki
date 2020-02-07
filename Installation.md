@@ -4,14 +4,14 @@ To Install the tool there are some methods:
 * Method 2 -> Clone the repository locally, open it with visual studio or your favorites IDE or text editor and compile with .net framework 4.7+ CLR (.net 4,7 >=).
 
 General Requirements:
--Windows 8 up with latest update (latest Microsoft .net framework Update)
--Any Modern PC Processor (multicore is better because this application is multithreaded)
--Windows 8.1 up with .NET Framework Installed with latest update
+* Windows 8 up with latest update (latest Microsoft .net framework Update)
+* Any Modern PC Processor (multicore is better because this application is multithreaded)
+* Windows 8.1 up with .NET Framework Installed with latest update
 
 Requirements for working and compile the project:
--Quad Core intel core generation Series or AMD Ryzen Series
--4GB RAM and better
--.NET CLR compiler installed
--Visual studio with .NET Framework 4.7+ to easily manage Dependency files
--Your Favorites Text Editor (Optional)
+* Quad Core intel core generation Series or AMD Ryzen Series
+* 4GB RAM and better
+* .NET CLR compiler installed
+* Visual studio with .NET Framework 4.7+ to easily manage Dependency files
+* Your Favorites Text Editor (Optional)
 
