@@ -1,7 +1,7 @@
 To Install the tool there are some methods:
 
 * Method 1 -> Download the official compiled version of the application in the github release link that provided by ChronomeDev here https://github.com/chronomedev/ChronomeHyperAccess/releases by running the executable.
-* Method 2 -> Clone the repository locally, open it with visual studio or your favorites IDE or text editor and compile with .net framework 4.7 CLR eqal upper (.net 4,7 >=).
+* Method 2 -> Clone the repository locally, open it with visual studio or your favorites IDE or text editor and compile with .net framework 4.7+ CLR (.net 4,7 >=).
 
 General Requirements:
 -Windows 8 up with latest update (latest Microsoft .net framework Update)
