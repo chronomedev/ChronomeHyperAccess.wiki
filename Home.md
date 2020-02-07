@@ -5,7 +5,7 @@ Welcome to the ChronomeHyperAccess wiki!
 
 This wiki is created to help you operate the tool. This is an open-source project, you can download it, modify, and distribute it without any cost but you must credit the base author or the repository. Please Refer to GNU Public Licence. 
 
-This wiki is divided into some of categories:
+This wiki is divided into three categories:
 1. Installation
 2. User Interface
 3. Making .htaccess 
