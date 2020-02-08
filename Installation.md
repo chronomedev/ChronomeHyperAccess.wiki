@@ -7,6 +7,7 @@ General Requirements:
 * Windows 8 up with latest update (latest Microsoft .net framework Update)
 * Any Modern PC Processor (multicore is better because this application is multithreaded)
 * Windows 8.1 up with .NET Framework Installed with latest update
+* Apache Webserver 2.4 with rewrite module enabled
 
 Requirements for working and compile the project:
 * Windows 8 and newer with 64 bit operating system Installed
